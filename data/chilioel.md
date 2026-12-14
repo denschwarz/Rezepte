@@ -1,4 +1,4 @@
-Chrispy Chiliöl
+Crispy Chiliöl
 -----------------
 
 **Zutaten**
