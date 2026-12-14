@@ -36,7 +36,7 @@ title: " "
 * [American Dressing](./data/american_dressing.md)
 * [Bechamel](./data/bechamel.md)
 * [Caesar Dressing](./data/caesar_dressing.md)
-* [Chrispy Chiliöl](./data/chilioel.md)
+* [Crispy Chiliöl](./data/chilioel.md)
 * [Erdnusssoße](./data/erdnusssosse.md)
 * [Knoblauchöl](./data/knoblauchoel.md)
 * [Khao Soi Curry Paste](./data/khao_soi_curry_paste.md)
